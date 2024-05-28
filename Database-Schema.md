@@ -1,4 +1,4 @@
-### Users
+## Users
 
 | Column        | Data Type | Details       |
 |---------------|-----------|---------------|
@@ -8,7 +8,7 @@
 | email         | varchar   | not null, unique|
 
 
-### Posts
+## Posts
 
 | Column        | Data Type     | Details              |
 |---------------|-----------|--------------------------|
@@ -19,9 +19,9 @@
 | created_at    | timestamp |                          |
 | updated_at    | timestamp |                          |
 
-`user_id `references `users` table
+* `user_id `references `users` table
 
-### Comments
+## Comments
 
 | Column        | Data Type | Details       |
 |---------------|-----------|---------------|
@@ -32,10 +32,10 @@
 | created_at    | timestamp |               |
 | updated_at    | timestamp |               |
 
-`user_id` references `users` table
-`post_id` references `posts` table
+* `user_id` references `users` table
+* `post_id` references `posts` table
 
-### Likes
+## Likes
 
 | Column        | Type      | Details       |
 |---------------|-----------|---------------|
@@ -44,5 +44,5 @@
 | user_id       | integer   | not null      |
 | post_id       | integer   | not null      |
 
-`user_id` references `users` table
-`post_id` references `posts` table
+* `user_id` references `users` table
+* `post_id` references `posts` table
