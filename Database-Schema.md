@@ -19,6 +19,8 @@
 | created_at    | timestamp |                          |
 | updated_at    | timestamp |                          |
 
+`user_id `references `users` table
+
 ### Comments
 
 | Column        | Data Type | Details       |
@@ -30,11 +32,17 @@
 | created_at    | timestamp |               |
 | updated_at    | timestamp |               |
 
+`user_id` references `users` table
+`post_id` references `posts` table
+
 ### Likes
 
 | Column        | Type      | Details       |
 |---------------|-----------|---------------|
-| id            | integer   |               |
-| like_counter  | integer   |               |
-| user_id       | integer   |               |
-| post_id       | integer   |               |
+| id            | integer   | not null      |
+| like_counter  | integer   | not null      |
+| user_id       | integer   | not null      |
+| post_id       | integer   | not null      |
+
+`user_id` references `users` table
+`post_id` references `posts` table
