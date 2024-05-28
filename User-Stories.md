@@ -39,4 +39,22 @@
     * I want to log out of my account and be redirected to the splash page.
       * So that I can easily log out to keep my information secure.
 
+## User Feed
 
+### Home Feed
+* As a user that has just logged in, I want to be redirected to my Home Feed
+  * I want to view all posts so that I can browse through the content shared by others
+  * I want to view all comments on a post so that I can see the discussion and feedback from other users
+  * I want to view the likes on a post so that I can see how popular or appreciated the post is by others
+  * I want to like a post so that I can show my appreciation for the content shared by others
+  * I want to unlike a post so that I can retract my like if I change my mind
+### My Posts
+* As a logged in user, I want to post on Rumblr
+   * I want to create a post so that I can share my thoughts, images, or other content with the community
+   * I want to update my posts so that I can make corrections or changes to my previously shared content.
+   * I want to delete my posts so that I can remove content that I no longer wish to share
+### My Comments
+* As a logged in user, I want to comment on Rumblr posts
+   * I want to create a comment on a post so that I can participate in the discussion or provide feedback
+   * I want to update my comment on a post so that I can correct or change my input
+   * I want to delete my comment from a post so that I can remove any comments I no longer wish to display
