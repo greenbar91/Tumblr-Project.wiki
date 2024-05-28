@@ -14,7 +14,7 @@
 
 | Column        | Data Type     | Details              |
 |---------------|-----------|--------------------------|
-| id            | integer   | primary key              |
+| id            | integer   | pk, not null             |
 | title         | varchar   | not null                 |
 | body          | text      | not null                 |
 | user_id       | integer   | not null                 |
@@ -41,7 +41,7 @@
 
 | Column        | Type      | Details       |
 |---------------|-----------|---------------|
-| id            | integer   | not null      |
+| id            | integer   | pk, not null  |
 | like_counter  | integer   | not null      |
 | user_id       | integer   | not null      |
 | post_id       | integer   | not null      |
