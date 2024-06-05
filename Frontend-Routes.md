@@ -34,6 +34,6 @@ This web application consists of routes designed for user access and interaction
     * `POST /following/<int:user_id>`
     * `DELETE /following/<int:user_id>`
 
-## /following
+## `/following`
 * This page shows all follows for current user
     * `GET /following`
