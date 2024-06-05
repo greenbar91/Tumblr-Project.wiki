@@ -24,7 +24,7 @@ This web application consists of routes designed for user access and interaction
 
 ## `/explore/trending`
 * This page shows trending posts
-    * `GET /explore/trending`
+    * `GET /posts`
 
 ## `/posts/<int:post_id>`
 * This page shows a specific post with its associated comments, likes, etc
