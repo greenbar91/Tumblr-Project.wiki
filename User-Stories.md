@@ -58,7 +58,7 @@
    * I want to create a comment on a post so that I can participate in the discussion or provide feedback
    * I want to update my comment on a post so that I can correct or change my input
    * I want to delete my comment from a post so that I can remove any comments I no longer wish to display
-*** My Follows
+### My Follows
 * As a logged in user, I want to follow other users
     * I want to both follow and unfollow other users
     * I want to see all other users I'm following and their respective posts on my home feed
