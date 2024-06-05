@@ -26,8 +26,14 @@ This web application consists of routes designed for user access and interaction
 * This page shows trending posts
     * `GET /explore/trending`
 
-## `/posts/<post_id>`
+## `/posts/<int:post_id>`
 * This page shows a specific post with its associated comments, likes, etc
-    * `GET /posts/<post_id>`
-    * `POST /posts/<post_id>`
-    * `PATCH /posts/<post_id>`
+    * `GET /posts/<int:post_id>`
+    * `POST /posts/<int:post_id>`
+    * `PATCH /posts/<int:post_id>`
+    * `POST /following/<int:user_id>`
+    * `DELETE /following/<int:user_id>`
+
+## /following
+* This page shows all follows for current user
+    * `GET /following`
