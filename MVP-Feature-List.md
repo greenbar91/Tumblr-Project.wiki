@@ -11,6 +11,8 @@
 * Logged in users will be able to create, update and delete comments on posts
 ## 5. Likes
 * Logged in users will be able to like and unlike posts
+## 6. Follows
+* Logged in users can follow, unfollow and see who they follow (and their respective posts)
 ## ADD MORE TO LIST AS NEEDED
 ## Production README
 * Brief explanation of what the app is and does.
