@@ -48,3 +48,4 @@
 
 * `user_id` references `users` table
 * `post_id` references `posts` table
+
