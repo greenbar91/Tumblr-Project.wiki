@@ -49,3 +49,13 @@
 * `user_id` references `users` table
 * `post_id` references `posts` table
 
+## Follow
+
+| Column        | Type      | Details       |
+|---------------|-----------|---------------|
+| follower_id       | integer   | not null      |
+| followed_id       | integer   | not null      |
+
+* `follower_id` references `users` table
+* `followed_id` references `users` table
+
