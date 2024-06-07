@@ -53,8 +53,8 @@
 
 | Column        | Type      | Details       |
 |---------------|-----------|---------------|
-| follower_id       | integer   | not null      |
-| followed_id       | integer   | not null      |
+| follower_id       | integer   | pk, not null      |
+| followed_id       | integer   | pk, not null      |
 
 * `follower_id` references `users` table
 * `followed_id` references `users` table
