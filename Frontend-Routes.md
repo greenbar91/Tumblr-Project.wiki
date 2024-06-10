@@ -37,3 +37,8 @@ This web application consists of routes designed for user access and interaction
 ## `/following`
 * This page shows all follows for current user
     * `GET /following`
+
+## `/blogs`
+* This page shows all posts of the current user
+    * `GET /posts/current`
+
