@@ -16,13 +16,11 @@ This web application consists of routes designed for user access and interaction
 * `GET /signup`
 * `POST /signup`
 
-### TUMBLR COMBINES login/signup modal, ASK FOR CLARIFICATION
-
-## `/dashboard`
+## `/home`
 * This page shows the logged in users feed, consisting of followed accounts and their posts
     * `GET /dashboard`
 
-## `/explore/trending`
+## `/explore`
 * This page shows trending posts
     * `GET /posts`
 
@@ -37,6 +35,10 @@ This web application consists of routes designed for user access and interaction
 ## `/following`
 * This page shows all follows for current user
     * `GET /following`
+
+## `/likes`
+* This page shows all liked posts
+    * `GET /likes`
 
 ## `/blogs`
 * This page shows all posts of the current user
