@@ -14,3 +14,6 @@ Essential features required for the minimum viable product (MVP)
 
 ## [User Stories](https://github.com/greenbar91/Tumblr-Project/wiki/User-Stories)
 A list of user stories for each feature along with their corresponding acceptance criteria
+
+## [Redux State]()
+Chart of the redux store state 
