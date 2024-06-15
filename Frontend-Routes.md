@@ -2,7 +2,7 @@
 This web application consists of routes designed for user access and interaction.
 
 ## `/`
-* This page will show a login/signup as well as a few trending posts (after scrolling will prompt signup/login)
+* This page will show a login/signup as well as a few trending posts
 * `GET /`
 
 
@@ -18,7 +18,7 @@ This web application consists of routes designed for user access and interaction
 
 ## `/home`
 * This page shows the logged in users feed, consisting of followed accounts and their posts
-    * `GET /dashboard`
+    * `GET /home`
 
 ## `/explore`
 * This page shows trending posts
@@ -35,12 +35,18 @@ This web application consists of routes designed for user access and interaction
 ## `/following`
 * This page shows all follows for current user
     * `GET /following`
+    * `POST /following/<int:followed_id>`
+    * `DELETE /following/<int:followed_id>`
 
 ## `/likes`
 * This page shows all liked posts
     * `GET /likes`
+    * `POST /likes/<int:post_id>`
+    * `DELETE /likes/<int:post_id>`
 
 ## `/blogs`
 * This page shows all posts of the current user
     * `GET /posts/current`
+    * `PUT /posts/<int:post_id>`
+    * `DELETE /posts/<int:post_id>`
 
