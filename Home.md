@@ -6,7 +6,7 @@ API routes that return JSON, enabling the frontend to access the database via th
 ## [Database Schema](https://github.com/greenbar91/Tumblr-Project/wiki/Database-Schema)
 Schema of the PostgresQL database
 
-## [Frontend Routes and Components](https://github.com/greenbar91/Tumblr-Project/wiki/Frontend-Routes)
+## [Frontend Routes and Components](https://github.com/greenbar91/Tumblr-Project/wiki/Frontend-Routes-and-Components)
 Routes that serve interactive HTML pages for user engagement and list of components used
 
 ## [MVP Feature List](https://github.com/greenbar91/Tumblr-Project/wiki/MVP-Feature-List)
