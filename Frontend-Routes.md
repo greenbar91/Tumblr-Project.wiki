@@ -59,7 +59,7 @@ This web application consists of routes designed for user access and interaction
     * `PUT /posts/<int:post_id>`
     * `DELETE /posts/<int:post_id>`
 
-# `Components`
+# Components
 * AuthFormModal
 * CommentsPage
 * CreateContentButton
