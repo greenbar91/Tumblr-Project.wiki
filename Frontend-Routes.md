@@ -47,6 +47,7 @@ This web application consists of routes designed for user access and interaction
 ## `/blogs`
 * This page shows all posts of the current user
     * `GET /posts/current`
+    * `POST /posts/<int:post_id>`
     * `PUT /posts/<int:post_id>`
     * `DELETE /posts/<int:post_id>`
 
