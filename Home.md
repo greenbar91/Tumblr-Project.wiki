@@ -1,4 +1,5 @@
 # Welcome to the Rumblr-Project wiki!
+![](https://i.imgur.com/BgmyTZ8.png)
 
 ##  [API Routes](https://github.com/greenbar91/Tumblr-Project/wiki/API-Routes)
 API routes that return JSON, enabling the frontend to access the database via the backend
