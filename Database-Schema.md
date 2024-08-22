@@ -8,6 +8,7 @@
 | username      | varchar   | not null      |
 | hashed_password | varchar | not null      |
 | email         | varchar   | not null, unique|
+| profile_pic   | varchar   | nullable      |
 
 
 ## Posts
